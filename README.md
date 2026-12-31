@@ -21,8 +21,8 @@ A collection of Jupyter notebooks covering supervised learning, hyperparameter t
 
 | # | Notebook | Topics |
 |---|----------|--------|
-| 4 | [Clustering](4_UnsupervisedLearning_Kmeans_Clustering_DBScan_Clustering.ipynb) | K-Means, DBSCAN |
-| 4 | [Dimensionality Reduction](4_UnsupervisedLearning_DR%28Dimensionality%20Reduction%29%20by%20PCA.ipynb) | Principal Component Analysis (PCA) |
+| 4 | [Clustering](4_1_UnsupervisedLearning_Kmeans_Clustering_DBScan_Clustering.ipynb) | K-Means, DBSCAN |
+| 4 | [Dimensionality Reduction](4_2_UnsupervisedLearning_DR%28Dimensionality%20Reduction%29%20by%20PCA.ipynb) | Principal Component Analysis (PCA) |
 
 ## 🛠️ Tech Stack
 
